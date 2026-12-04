@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Engineering Seminar Registration</title>
+    <link rel = "stylesheet" href = "style2.css">
+</head>
+<body>
+    <header class = "event-header">
+        <h1>Modern Web Engineering Seminar</h1>
+        <p>Sukkur IBA University &mdash; Department of Computer Science</p>
+    </header>
+
+    <main>
+        <section class = "event-info">
+        <h2>About the Event</h2>
+        <p>Join us for a half-day seminar on building fast, accessible and maintainable 
+            web applications. Industry speakers and faculty will share practical tips on HTML5, 
+            CSS3 and modern JavaScript. All students are welcome.
+        </p>
+        </section>
+        <section class = "schedule">
+        <h2>Seminar Schedule</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Session</th>
+                    <th>Speaker</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>10:00 AM</td>
+                    <td>Welcome and Introduction</td>
+                    <td>Fahad Bashir</td>
+                </tr>
+                <tr>
+                    <td>10:30 AM</td>
+                    <td>Responsive Design with CSS3</td>
+                    <td>Guest Speaker</td>
+                </tr>
+                <tr>
+                    <td>11:30 AM</td>
+                    <td>JavaScript for Interactive Pages</td>
+                    <td>Faculty Member</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        </section>
+
+    <section class="registration">
+        <h2>Register now</h2>
+        <form id = "registrationForm">
+            <label for="participantName">Name</label>
+            <input type = "text" id = "participantName" name = "participantName"
+            placeholder="Enter your full name">
+            <label for="participantEmail">Email</label>
+            <input type = "email" id = "participantEmail" name = "participantEmail"
+            placeholder="example@gmail.com">
+            <label for="eventDate">Event Date</label>
+            <input type = "date" id = "eventDate" name = "eventDate"
+            placeholder="example@gmail.com">
+
+            <button type = "submit">Register</button>
+        </form>
+        <p id = "welcomeMessage" class = "welcome-message" role="status"></p>
+    </section>
+    </main>
+
+    <footer class = "site-footer">
+        <p> &copy; Sukkur IBA University. All Rights Reserved</p>
+    </footer>
+
+    <script src = "script2.js"></script>
+    
+</body>
+</html>
